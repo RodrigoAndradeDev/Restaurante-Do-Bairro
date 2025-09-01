@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+
+* {
+        margin: 0;
+        border: 0;
+        padding: 0;
+      }
+
+:root{
+    --corprojeto1: rgb(172, 10, 10);
+    --corprojeto2: rgb(224, 16, 16);
+    --corprojeto3: rgb(151, 42, 42);
+    --corprojeto4: rgb(170, 170,21);
+    --corprojeto5: rgb(247, 247, 7);
+    --corprojeto6: rgb(255, 136, 0);
+}
+html{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    scroll-behavior: smooth;
+}
+main {
+    background-color: var(--branco);
+    padding: 1%;
+    margin: auto;
+    width: 90%;
+    border-radius: 20px;
+    box-shadow: 3px 3px 10px 0px;
+   
+}
+
+header{
+    background: linear-gradient(var(--corprojeto6), var(--corprojeto1) , var(--corprojeto1) );
+    color: white;
+    position: fixed;
+    width: 100%;
+    margin: 0;
+    
+}
+body{
+    background-color: white;
+   
+  
+}
+footer{
+    background: linear-gradient(var(--corprojeto1), var(--corprojeto1) , var(--corprojeto6) );
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 2%;
+}
+nav{
+        display: block;
+        text-align: center;
+        padding: 2px;
+        font-size: 1.3em;
+        word-spacing: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    
+    
+}
+
+
+img{
+    padding-top: 2%;
+    width: 80%; 
+    
+}
+
+.menu{
+    color: var(white);
+    background-color: var(--corprojeto1);
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px var(--corprojeto6);
+    font-size: 1.4em;
+}
+
+.grid-conteudo{
+    background-color: white; padding: 0,5%;
+    
+  
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    max-width: 1024px;
+    margin: auto;
+    gap: 8px;
+    
+    
+    
+}
+.grid div{
+    background-color: white;
+    text-align: center;
+    padding: 2px;
+    border-radius: 5%;
+    box-shadow: 1px 1px 1px 2px var(--corprojeto6);
+    
+    
+}
+aside{
+    background-color: white;
+    padding: 1%;
+    margin: auto;
+    width: 90%;
+    border-radius: 20px;
+    box-shadow: 3px 3px 10px 0px;
+    
+}
+p{
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+
+#topo{
+    width: 400px; height: 130px; display: block; margin: auto;
+}
+#rodape{
+    width: 150px; height: 150px; display: block; margin: auto;
+}
+
+@media(min-width: 320px) and (max-width: 1024px){
+    #topo{
+    width: 340px; height: 100px; display: block; margin: auto;
+    }
+    #rodape{
+    width: 100px; height: 100px; display: block; margin: auto;
+}
+}
+.separador {
+    margin-top: 10%;
+}
+.separador-conteudo{
+    margin-top: 0.5%;
+}
+.separador-conteudo-opcoes{
+    margin-top: 12%;
+}
+@media (min-width:320px) and (max-width: 600px){
+    .separador-conteudo-opcoes{
+    margin-top: 25%;
+}
+}
+@media (min-width:600px) and (max-width: 1023px){
+    .separador-conteudo-opcoes{
+    margin-top: 17%;
+}
+}
+
+@media (min-width: 320px) and (max-width: 550px){
+.separador {
+    margin-top: 20%;
+}
+.separador-conteudo{
+    margin-top: 0.5%;
+}
+
+}
+@media (min-width: 550px) and (max-width: 1024px){
+.separador {
+    margin-top: 16%;
+}
+.separador-conteudo{
+    margin-top: 0.5%;
+}
+
+
+
+}
+h1{font-size: 3em; margin-top: 1%; text-align: center; color: var(--corprojeto1); font-family: "kaushan Script", cursive ;
+text-shadow: 1px 1px 1px var(--corprojeto6);}
+h2{font-size: 1.7em; color: var(--corprojeto1); text-align: center; text-shadow: 1px 1px 1px var(--corprojeto6) ; font-style: italic;}
+h3{font-size: 1.5em;}
+h4{font-size: 1;}
+h1,h2,h3,h4,h5,h6{
+    
+    padding-bottom: 0.5%; padding-top: 0.5%;
+}
+
+@media(min-width: 320px) and (max-width: 1024px){
+    h1{font-size: 2.5em; margin-top: 1%; text-align: center; color: var(--corprojeto1); font-family: "kaushan Script", cursive;
+    text-shadow: 1px 1px 1px var(--corprojeto6);}
+
+    h2{font-size: 1.7em; color: var(--corprojeto1); text-align: center; text-shadow: 1px 1px 1px var(--corprojeto6) ;
+        font-style: italic; 
+}
+}
+#whatts{
+    width: 70px;
+    height: 70px;
+    right: 0;
+    bottom: 0;
+    position: fixed;
+    text-align: center;
+    margin: 4em;
+}
+@media(min-width: 320px) and (max-width: 1024px){
+    #whatts{
+    width: 70px;
+    height: 70px;
+    right: 0;
+    bottom: 0;
+    position: fixed;
+    text-align: center;
+    margin: 1.5em;
+   
+    }
+}
